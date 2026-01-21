@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+		<div class="block">
+			<div class="row">
+				<label for="r">R:</label>
+				<input id="r" type="number" min="0" max="255" value="0">
+			</div>
+			<div class="row">
+				<label for="g">G:</label>
+				<input id="g" type="number" min="0" max="255" value="0">
+			</div>
+			<div class="row">
+				<label for="b">B:</label>
+				<input id="b" type="number" min="0" max="255" value="0">
+			</div>
+
+			<button id="apply">Применить</button>
+		</div>
+		<div class="block">
+			<div id="square"></div>
+		</div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
